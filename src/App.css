@@ -1,0 +1,111 @@
+html, body {
+    margin: 0;
+    background: #fafafa;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+header {
+    background-color: #F55A5A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    height: 55px;
+    gap: 8px;
+}
+
+header > img {
+    margin: 0;
+    width: 30px;
+    height: 30px;
+}
+
+header > h1 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: 0;
+    font-family: inherit;
+    letter-spacing: 0.5px;
+}
+
+article.journal-entry {
+    display: flex;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 32px 40px;
+    margin: 40px auto;
+    max-width: 700px;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 10px;
+}
+
+.main-image-container {
+    width: 125px;
+    height: 168px;
+    overflow: hidden;
+    border-radius: 5px;
+    flex-shrink: 0;
+    background: #eee;
+}
+
+.main-image {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.journal-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.journal-location-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.Marker {
+    width: 12px;
+    height: 12px;
+    margin-right: 4px;
+}
+
+.journal-location {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    color: #222;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.journal-link {
+    color: #918E9B;
+    font-size: 0.85rem;
+    text-decoration: underline;
+    margin-left: 12px;
+}
+
+.journal-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+}
+
+.journal-date {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+}
+
+.journal-description {
+    font-size: 1rem;
+    color: #222;
+    margin: 0;
+}
